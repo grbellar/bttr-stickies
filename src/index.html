@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bttr Stickies</title>
+    <script type="module" src="/main.js" defer></script>
+  </head>
+
+  <body>
+    <div id="app">
+      <header class="toolbar">
+        <button id="new-note" class="btn-primary" title="New Note">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 5v10m-5-5h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          New Note
+        </button>
+        <div class="toolbar-actions">
+          <button id="clear-all" class="btn-danger" title="Clear All Notes">Clear All</button>
+        </div>
+      </header>
+
+      <div id="notes-container" class="notes-container">
+        <!-- Notes will be dynamically added here -->
+      </div>
+    </div>
+
+    <!-- Note Template -->
+    <template id="note-template">
+      <div class="note">
+        <div class="note-header">
+          <div class="note-handle"></div>
+          <div class="note-actions">
+            <button class="note-minimize" title="Minimize">−</button>
+            <button class="note-close" title="Delete">×</button>
+          </div>
+        </div>
+        <div class="note-content">
+          <textarea class="note-text" placeholder="Start typing..."></textarea>
+        </div>
+        <div class="note-footer">
+          <span class="note-date"></span>
+        </div>
+      </div>
+    </template>
+  </body>
+</html>
